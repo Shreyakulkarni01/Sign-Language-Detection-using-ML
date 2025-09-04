@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives & datasets
+*.zip
+*.tar
+*.gz
+
+# Large/ML model files (uncomment if you DON'T want to track them)
+# *.h5
+# *.hdf5
+# *.tflite
+# *.onnx
+# *.pt
+# *.pb
